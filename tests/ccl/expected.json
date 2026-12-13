@@ -1,0 +1,494 @@
+{
+  "3-0": {
+    "pods": [
+      [
+        "Player 2",
+        "Player 0",
+        "Player 1"
+      ]
+    ],
+    "best_maximum_overlap": 23,
+    "best_total_overlap": 23,
+    "successful_trials": 300,
+    "average_maximum_overlap": 23.0,
+    "average_total_overlap": 23.0
+  },
+  "3-1": {
+    "pods": [
+      [
+        "Player 0",
+        "Player 1",
+        "Player 2"
+      ]
+    ],
+    "best_maximum_overlap": 23,
+    "best_total_overlap": 23,
+    "successful_trials": 300,
+    "average_maximum_overlap": 23.0,
+    "average_total_overlap": 23.0
+  },
+  "3-42": {
+    "pods": [
+      [
+        "Player 2",
+        "Player 1",
+        "Player 0"
+      ]
+    ],
+    "best_maximum_overlap": 23,
+    "best_total_overlap": 23,
+    "successful_trials": 300,
+    "average_maximum_overlap": 23.0,
+    "average_total_overlap": 23.0
+  },
+  "3-919": {
+    "pods": [
+      [
+        "Player 1",
+        "Player 2",
+        "Player 0"
+      ]
+    ],
+    "best_maximum_overlap": 23,
+    "best_total_overlap": 23,
+    "successful_trials": 300,
+    "average_maximum_overlap": 23.0,
+    "average_total_overlap": 23.0
+  },
+  "7-0": {
+    "pods": [
+      [
+        "Player 0",
+        "Player 3",
+        "Player 6"
+      ],
+      [
+        "Player 5",
+        "Player 1",
+        "Player 4",
+        "Player 2"
+      ]
+    ],
+    "best_maximum_overlap": 13,
+    "best_total_overlap": 32,
+    "successful_trials": 300,
+    "average_maximum_overlap": 27.486666666666668,
+    "average_total_overlap": 52.07
+  },
+  "7-1": {
+    "pods": [
+      [
+        "Player 3",
+        "Player 6",
+        "Player 0"
+      ],
+      [
+        "Player 1",
+        "Player 2",
+        "Player 4",
+        "Player 5"
+      ]
+    ],
+    "best_maximum_overlap": 13,
+    "best_total_overlap": 32,
+    "successful_trials": 300,
+    "average_maximum_overlap": 28.016666666666666,
+    "average_total_overlap": 53.00333333333333
+  },
+  "7-42": {
+    "pods": [
+      [
+        "Player 5",
+        "Player 2",
+        "Player 1",
+        "Player 4"
+      ],
+      [
+        "Player 0",
+        "Player 3",
+        "Player 6"
+      ]
+    ],
+    "best_maximum_overlap": 13,
+    "best_total_overlap": 32,
+    "successful_trials": 300,
+    "average_maximum_overlap": 27.72,
+    "average_total_overlap": 52.906666666666666
+  },
+  "7-919": {
+    "pods": [
+      [
+        "Player 2",
+        "Player 5",
+        "Player 1",
+        "Player 4"
+      ],
+      [
+        "Player 3",
+        "Player 0",
+        "Player 6"
+      ]
+    ],
+    "best_maximum_overlap": 13,
+    "best_total_overlap": 32,
+    "successful_trials": 300,
+    "average_maximum_overlap": 28.043333333333333,
+    "average_total_overlap": 53.77
+  },
+  "15-0": {
+    "pods": [
+      [
+        "Player 12",
+        "Player 11",
+        "Player 8",
+        "Player 5"
+      ],
+      [
+        "Player 9",
+        "Player 2",
+        "Player 10"
+      ],
+      [
+        "Player 4",
+        "Player 7",
+        "Player 6",
+        "Player 3"
+      ],
+      [
+        "Player 0",
+        "Player 1",
+        "Player 13",
+        "Player 14"
+      ]
+    ],
+    "best_maximum_overlap": 18,
+    "best_total_overlap": 54,
+    "successful_trials": 300,
+    "average_maximum_overlap": 40.443333333333335,
+    "average_total_overlap": 129.97
+  },
+  "15-1": {
+    "pods": [
+      [
+        "Player 5",
+        "Player 14",
+        "Player 3"
+      ],
+      [
+        "Player 13",
+        "Player 8",
+        "Player 12",
+        "Player 1"
+      ],
+      [
+        "Player 2",
+        "Player 6",
+        "Player 10",
+        "Player 9"
+      ],
+      [
+        "Player 11",
+        "Player 4",
+        "Player 0",
+        "Player 7"
+      ]
+    ],
+    "best_maximum_overlap": 16,
+    "best_total_overlap": 59,
+    "successful_trials": 300,
+    "average_maximum_overlap": 42.06333333333333,
+    "average_total_overlap": 131.65
+  },
+  "15-42": {
+    "pods": [
+      [
+        "Player 14",
+        "Player 8",
+        "Player 11"
+      ],
+      [
+        "Player 12",
+        "Player 2",
+        "Player 13",
+        "Player 4"
+      ],
+      [
+        "Player 0",
+        "Player 7",
+        "Player 3",
+        "Player 1"
+      ],
+      [
+        "Player 5",
+        "Player 10",
+        "Player 6",
+        "Player 9"
+      ]
+    ],
+    "best_maximum_overlap": 16,
+    "best_total_overlap": 73,
+    "successful_trials": 300,
+    "average_maximum_overlap": 41.00333333333333,
+    "average_total_overlap": 130.72
+  },
+  "15-919": {
+    "pods": [
+      [
+        "Player 5",
+        "Player 14",
+        "Player 11"
+      ],
+      [
+        "Player 10",
+        "Player 6",
+        "Player 0",
+        "Player 1"
+      ],
+      [
+        "Player 2",
+        "Player 8",
+        "Player 12",
+        "Player 9"
+      ],
+      [
+        "Player 4",
+        "Player 3",
+        "Player 13",
+        "Player 7"
+      ]
+    ],
+    "best_maximum_overlap": 18,
+    "best_total_overlap": 53,
+    "successful_trials": 300,
+    "average_maximum_overlap": 41.06,
+    "average_total_overlap": 130.20333333333335
+  },
+  "32-0": {
+    "pods": [
+      [
+        "Player 21",
+        "Player 15",
+        "Player 28",
+        "Player 30"
+      ],
+      [
+        "Player 13",
+        "Player 7",
+        "Player 4",
+        "Player 17"
+      ],
+      [
+        "Player 12",
+        "Player 1",
+        "Player 0",
+        "Player 31"
+      ],
+      [
+        "Player 5",
+        "Player 6",
+        "Player 11",
+        "Player 2"
+      ],
+      [
+        "Player 27",
+        "Player 9",
+        "Player 29",
+        "Player 20"
+      ],
+      [
+        "Player 14",
+        "Player 24",
+        "Player 16",
+        "Player 25"
+      ],
+      [
+        "Player 8",
+        "Player 22",
+        "Player 18",
+        "Player 10"
+      ],
+      [
+        "Player 26",
+        "Player 3",
+        "Player 23",
+        "Player 19"
+      ]
+    ],
+    "best_maximum_overlap": 29,
+    "best_total_overlap": 214,
+    "successful_trials": 300,
+    "average_maximum_overlap": 47.79666666666667,
+    "average_total_overlap": 302.0833333333333
+  },
+  "32-1": {
+    "pods": [
+      [
+        "Player 24",
+        "Player 11",
+        "Player 5",
+        "Player 22"
+      ],
+      [
+        "Player 14",
+        "Player 30",
+        "Player 6",
+        "Player 26"
+      ],
+      [
+        "Player 19",
+        "Player 3",
+        "Player 17",
+        "Player 13"
+      ],
+      [
+        "Player 29",
+        "Player 2",
+        "Player 8",
+        "Player 23"
+      ],
+      [
+        "Player 18",
+        "Player 9",
+        "Player 25",
+        "Player 10"
+      ],
+      [
+        "Player 28",
+        "Player 20",
+        "Player 15",
+        "Player 16"
+      ],
+      [
+        "Player 31",
+        "Player 4",
+        "Player 0",
+        "Player 1"
+      ],
+      [
+        "Player 12",
+        "Player 21",
+        "Player 27",
+        "Player 7"
+      ]
+    ],
+    "best_maximum_overlap": 27,
+    "best_total_overlap": 164,
+    "successful_trials": 300,
+    "average_maximum_overlap": 47.336666666666666,
+    "average_total_overlap": 301.25666666666666
+  },
+  "32-42": {
+    "pods": [
+      [
+        "Player 10",
+        "Player 15",
+        "Player 22",
+        "Player 2"
+      ],
+      [
+        "Player 27",
+        "Player 9",
+        "Player 16",
+        "Player 8"
+      ],
+      [
+        "Player 1",
+        "Player 4",
+        "Player 19",
+        "Player 3"
+      ],
+      [
+        "Player 11",
+        "Player 18",
+        "Player 30",
+        "Player 31"
+      ],
+      [
+        "Player 28",
+        "Player 6",
+        "Player 0",
+        "Player 26"
+      ],
+      [
+        "Player 29",
+        "Player 24",
+        "Player 23",
+        "Player 5"
+      ],
+      [
+        "Player 20",
+        "Player 12",
+        "Player 25",
+        "Player 7"
+      ],
+      [
+        "Player 14",
+        "Player 13",
+        "Player 17",
+        "Player 21"
+      ]
+    ],
+    "best_maximum_overlap": 26,
+    "best_total_overlap": 142,
+    "successful_trials": 300,
+    "average_maximum_overlap": 47.46666666666667,
+    "average_total_overlap": 305.42
+  },
+  "32-919": {
+    "pods": [
+      [
+        "Player 7",
+        "Player 28",
+        "Player 27",
+        "Player 16"
+      ],
+      [
+        "Player 23",
+        "Player 4",
+        "Player 24",
+        "Player 9"
+      ],
+      [
+        "Player 11",
+        "Player 10",
+        "Player 20",
+        "Player 1"
+      ],
+      [
+        "Player 13",
+        "Player 26",
+        "Player 0",
+        "Player 18"
+      ],
+      [
+        "Player 17",
+        "Player 8",
+        "Player 19",
+        "Player 6"
+      ],
+      [
+        "Player 5",
+        "Player 2",
+        "Player 21",
+        "Player 22"
+      ],
+      [
+        "Player 14",
+        "Player 30",
+        "Player 3",
+        "Player 29"
+      ],
+      [
+        "Player 31",
+        "Player 25",
+        "Player 12",
+        "Player 15"
+      ]
+    ],
+    "best_maximum_overlap": 25,
+    "best_total_overlap": 189,
+    "successful_trials": 300,
+    "average_maximum_overlap": 47.50333333333333,
+    "average_total_overlap": 300.95
+  }
+}
