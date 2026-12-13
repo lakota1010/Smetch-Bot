@@ -1,6 +1,7 @@
 import asyncio
 import os
 import time
+from unittest.mock import Mock
 
 import pytest
 
@@ -37,6 +38,27 @@ async def test_real_worker_cancellation_and_capacity():
     with pytest.raises(UserError):
         await job
     assert not workers.jobs
+
+
+@pytest.mark.parametrize("failure", [EOFError, OSError])
+async def test_worker_pipe_closes_before_result(monkeypatch, failure):
+    context = Mock()
+    parent, child = Mock(), Mock()
+    context.Pipe.return_value = (parent, child)
+    parent.poll.return_value = True
+    parent.recv.side_effect = failure("private pipe details")
+    process = context.Process.return_value
+    process.is_alive.return_value = False
+    monkeypatch.setattr("app.modules.ccl.worker.multiprocessing.get_context", lambda _: context)
+    workers = Workers()
+    with pytest.raises(UserError, match="worker stopped") as exc:
+        await workers.run("stopped", ())
+    assert "private pipe details" not in str(exc.value)
+    assert not workers.jobs and not workers.slots.locked()
+    parent.close.assert_called_once()
+    child.close.assert_called_once()
+    process.join.assert_called_once()
+    process.close.assert_called_once()
 
 
 async def test_real_worker_timeout():
