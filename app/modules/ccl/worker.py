@@ -8,6 +8,8 @@ import time
 from app.errors import UserError
 from app.modules.ccl.engine import generate_pods, get_pod_sizes, pair_key
 
+STOPPED = "Optimization was canceled or the worker stopped. Use /pods status."
+
 
 def optimize(players, counts, previous, trials, new_count):
     result = generate_pods(players, get_pod_sizes(len(players)), counts, previous, trials)
@@ -66,14 +68,18 @@ class Workers:
             try:
                 while time.monotonic() < deadline:
                     if parent.poll():
-                        kind, result = parent.recv()
+                        # A closed writer can also make poll() report a readable pipe.
+                        try:
+                            kind, result = parent.recv()
+                        except (EOFError, OSError):
+                            raise UserError(STOPPED) from None
                         if kind != "ok":
                             raise UserError(
                                 "Optimization worker failed. Cancel this session and retry; contact an administrator if it repeats."
                             )
                         return result
                     if not process.is_alive():
-                        raise UserError("Optimization was canceled or the worker stopped. Use /pods status.")
+                        raise UserError(STOPPED)
                     await asyncio.sleep(0.1)
                 raise UserError("Optimization exceeded the time limit. Start again with fewer trials.")
             finally:
